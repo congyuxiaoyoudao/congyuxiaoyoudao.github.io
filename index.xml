@@ -1292,55 +1292,7 @@ $$&lt;/div&gt;
       <link>https://congyuxiaoyoudao.github.io/profolio/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://congyuxiaoyoudao.github.io/profolio/</guid>
-      <description>&lt;h2 id=&#34;graphics-projects&#34;&gt;Graphics Projects&lt;/h2&gt;
-&lt;ul class=&#34;favorite-list project-grid&#34;&gt;
-  
-    
-    
-      &lt;li class=&#34;favorite-entry project-entry&#34;&gt;
-        &lt;div class=&#34;favorite-surface project-surface&#34;&gt;
-          &lt;div class=&#34;project-preview&#34;&gt;
-            &lt;img class=&#34;project-art&#34; src=&#34;https://congyuxiaoyoudao.github.io/images/projects/webgpu.png&#34; alt=&#34;WebGPU triangle demo with interactive color controls&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-          &lt;/div&gt;
-          &lt;div class=&#34;project-copy&#34;&gt;
-            &lt;h3&gt;&lt;a class=&#34;project-link&#34; href=&#34;https://congyuxiaoyoudao.github.io/posts/interludes/webgpu-from-scratch/&#34;&gt;WebGPU from Scratch&lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-            &lt;p&gt;From setup to a colorful triangle, with vertex buffers, shaders, and interactive controls.&lt;/p&gt;
-          &lt;/div&gt;
-        &lt;/div&gt;
-      &lt;/li&gt;
-    
-  
-    
-    
-      &lt;li class=&#34;favorite-entry project-entry&#34;&gt;
-        &lt;div class=&#34;favorite-surface project-surface&#34;&gt;
-          &lt;div class=&#34;project-preview&#34;&gt;
-            &lt;img class=&#34;project-art&#34; src=&#34;https://congyuxiaoyoudao.github.io/images/projects/poisson.png&#34; alt=&#34;Diagram showing the steps from oriented points to a reconstructed surface&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-          &lt;/div&gt;
-          &lt;div class=&#34;project-copy&#34;&gt;
-            &lt;h3&gt;&lt;a class=&#34;project-link&#34; href=&#34;https://congyuxiaoyoudao.github.io/posts/interludes/poisson-reconstruction/&#34;&gt;Poisson Surface Reconstruction&lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-            &lt;p&gt;Exploring the mathematics behind reconstructing surfaces from oriented point clouds.&lt;/p&gt;
-          &lt;/div&gt;
-        &lt;/div&gt;
-      &lt;/li&gt;
-    
-  
-    
-    
-      &lt;li class=&#34;favorite-entry project-entry&#34;&gt;
-        &lt;div class=&#34;favorite-surface project-surface&#34;&gt;
-          &lt;div class=&#34;project-preview&#34;&gt;
-            &lt;img class=&#34;project-art&#34; src=&#34;https://congyuxiaoyoudao.github.io/images/projects/manga.png&#34; alt=&#34;Procedural manga speed lines and their Blender shader nodes&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-          &lt;/div&gt;
-          &lt;div class=&#34;project-copy&#34;&gt;
-            &lt;h3&gt;&lt;a class=&#34;project-link&#34; href=&#34;https://congyuxiaoyoudao.github.io/posts/interludes/manga-speed-lines/&#34;&gt;Drawing Manga Speed Lines&lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-            &lt;p&gt;Building procedural speed lines in Blender with radial patterns, noise, and masks.&lt;/p&gt;
-          &lt;/div&gt;
-        &lt;/div&gt;
-      &lt;/li&gt;
-    
-  
-&lt;/ul&gt;</description>
+      <description></description>
     </item>
     <item>
       <title>Publications</title>
