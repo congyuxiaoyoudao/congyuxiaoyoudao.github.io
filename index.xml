@@ -4,7 +4,7 @@
     <title>The Only Problem&#39;s Blog</title>
     <link>https://congyuxiaoyoudao.github.io/</link>
     <description>Recent content on The Only Problem&#39;s Blog</description>
-    <generator>Hugo -- 0.157.0</generator>
+    <generator>Hugo -- 0.172.2</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 25 Sep 2025 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://congyuxiaoyoudao.github.io/index.xml" rel="self" type="application/rss+xml" />
@@ -165,7 +165,8 @@ $$&lt;/div&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;0x02-泊松方程-poisson-equation&#34;&gt;0x02 泊松方程 Poisson Equation&lt;/h2&gt;
 &lt;blockquote&gt;
-&lt;p&gt;泊松表面重建其实不需要对泊松方程有什么很深刻的数学物理了解，笔者也非相关专业，所以就仅凭自己的想法写一点更为直观的解释&lt;/p&gt;</description>
+&lt;p&gt;泊松表面重建其实不需要对泊松方程有什么很深刻的数学物理了解，笔者也非相关专业，所以就仅凭自己的想法写一点更为直观的解释&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Interlude 4. 在点云数据中估计法线</title>
@@ -715,7 +716,8 @@ $$&lt;/div&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;ln&#34;&gt;16&lt;/span&gt;&lt;span class=&#34;cl&#34;&gt;        
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;ln&#34;&gt;17&lt;/span&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;n&#34;&gt;mat4&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;ortho&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;projectionMatrix&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;l&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;r&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;b&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;t&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;n&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;blockquote&gt;
-&lt;p&gt;远平面需设置得稍微大一点，避免光源的视锥范围无法覆盖全部场景&lt;/p&gt;</description>
+&lt;p&gt;远平面需设置得稍微大一点，避免光源的视锥范围无法覆盖全部场景&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Assignment 3. GAMES202 Homework 0</title>
@@ -957,11 +959,406 @@ $$&lt;/div&gt;
 &lt;p&gt;然而心底总潜藏着对近月之仪的向往，渴望捧起其矜持之下为人所漠视的——无声的冷焰。&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Activity</title>
+      <link>https://congyuxiaoyoudao.github.io/activity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://congyuxiaoyoudao.github.io/activity/</guid>
+      <description>&lt;h2 id=&#34;footprints&#34;&gt;Footprints&lt;/h2&gt;
+
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+  
+  
+  
+    
+    
+      
+      
+        
+          
+          
+            
+              
+                
+              
+              
+            
+          
+        
+      
+    
+  
+  
+    
+    
+    
+    
+    
+    
+  
+
+    
+    &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/maplibre-gl@5.15.0/dist/maplibre-gl.css&#34;&gt;
+    &lt;div id=&#34;footprint-globe&#34; data-places=&#34;[{&amp;#34;caption&amp;#34;:&amp;#34;北京 · 海淀&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:39.956074,&amp;#34;lon&amp;#34;:116.310316,&amp;#34;name&amp;#34;:&amp;#34;海淀区&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;南京 · 玄武&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:32.050678,&amp;#34;lon&amp;#34;:118.792199,&amp;#34;name&amp;#34;:&amp;#34;玄武区&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;杭州 · 钱塘&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:30.322904,&amp;#34;lon&amp;#34;:120.493972,&amp;#34;name&amp;#34;:&amp;#34;钱塘区&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;杭州 · 西湖&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:30.272934,&amp;#34;lon&amp;#34;:120.147376,&amp;#34;name&amp;#34;:&amp;#34;西湖区&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;杭州 · 淳安&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:29.604177,&amp;#34;lon&amp;#34;:119.044276,&amp;#34;name&amp;#34;:&amp;#34;淳安县&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;苏州 · 虎丘&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:31.294845,&amp;#34;lon&amp;#34;:120.566833,&amp;#34;name&amp;#34;:&amp;#34;虎丘区&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;绍兴 · 柯桥&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:30.078038,&amp;#34;lon&amp;#34;:120.476075,&amp;#34;name&amp;#34;:&amp;#34;柯桥区&amp;#34;},{&amp;#34;caption&amp;#34;:&amp;#34;深圳 · 南山&amp;#34;,&amp;#34;date&amp;#34;:&amp;#34;&amp;#34;,&amp;#34;lat&amp;#34;:22.531221,&amp;#34;lon&amp;#34;:113.92943,&amp;#34;name&amp;#34;:&amp;#34;南山区&amp;#34;}]&#34; data-fallback=&#34;/globe/earth.js&#34; aria-label=&#34;Map of footprints&#34;&gt;&lt;/div&gt;
+    &lt;p class=&#34;map-credits&#34;&gt;&lt;a href=&#34;https://openfreemap.org/&#34;&gt;OpenFreeMap&lt;/a&gt; · © &lt;a href=&#34;https://www.openmaptiles.org/&#34;&gt;OpenMapTiles&lt;/a&gt; · Data from &lt;a href=&#34;https://www.openstreetmap.org/copyright&#34;&gt;OpenStreetMap&lt;/a&gt;&lt;/p&gt;
+    &lt;script defer src=&#34;https://unpkg.com/maplibre-gl@5.15.0/dist/maplibre-gl.js&#34;&gt;&lt;/script&gt;
+    &lt;script defer src=&#34;https://congyuxiaoyoudao.github.io/globe/maplibre.js&#34;&gt;&lt;/script&gt;
+    &lt;div class=&#34;earth-stage&#34; hidden&gt;
+      &lt;canvas id=&#34;earth&#34; tabindex=&#34;0&#34; aria-label=&#34;Interactive Earth. Use arrow keys to rotate and plus or minus to zoom.&#34; data-surface=&#34;/globe/surface.jpg&#34; data-borders=&#34;/globe/borders.png&#34; data-water=&#34;/globe/water.jpg&#34;&gt;&lt;/canvas&gt;
+      &lt;canvas class=&#34;admin-map&#34; aria-hidden=&#34;true&#34; data-labels=&#34;/globe/admin-places.json&#34;&gt;&lt;/canvas&gt;
+      &lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;北京 · 海淀&#34; data-lat=&#34;39.956074&#34; data-lon=&#34;116.310316&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;北京 · 海淀&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;南京 · 玄武&#34; data-lat=&#34;32.050678&#34; data-lon=&#34;118.792199&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;南京 · 玄武&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;杭州 · 钱塘&#34; data-lat=&#34;30.322904&#34; data-lon=&#34;120.493972&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;杭州 · 钱塘&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;杭州 · 西湖&#34; data-lat=&#34;30.272934&#34; data-lon=&#34;120.147376&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;杭州 · 西湖&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;杭州 · 淳安&#34; data-lat=&#34;29.604177&#34; data-lon=&#34;119.044276&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;杭州 · 淳安&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;苏州 · 虎丘&#34; data-lat=&#34;31.294845&#34; data-lon=&#34;120.566833&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;苏州 · 虎丘&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;绍兴 · 柯桥&#34; data-lat=&#34;30.078038&#34; data-lon=&#34;120.476075&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;绍兴 · 柯桥&lt;/span&gt;&lt;/button&gt;&lt;button type=&#34;button&#34; class=&#34;earth-pin&#34; aria-expanded=&#34;false&#34; hidden aria-label=&#34;深圳 · 南山&#34; data-lat=&#34;22.531221&#34; data-lon=&#34;113.92943&#34;&gt;&lt;span class=&#34;footprint-label&#34;&gt;深圳 · 南山&lt;/span&gt;&lt;/button&gt;
+      &lt;p class=&#34;earth-error&#34; role=&#34;status&#34;&gt;&lt;/p&gt;
+      &lt;noscript&gt;&lt;p class=&#34;earth-error&#34;&gt;Enable JavaScript to explore the globe.&lt;/p&gt;&lt;/noscript&gt;
+    &lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Entertain</title>
+      <link>https://congyuxiaoyoudao.github.io/entertain/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://congyuxiaoyoudao.github.io/entertain/</guid>
+      <description>&lt;p&gt;I will show you how I entertain myself in my spare time. I&amp;rsquo;ve put some of my treasure here.&lt;/p&gt;
+&lt;p&gt;I like playing video games, and my favorites are 
+
+
+
+
+
+
+
+  
+  &lt;a href=&#34;https://en.wiktionary.org/wiki/JRPG&#34;&gt;JRPG&lt;/a&gt;
+
+ and 
+
+
+
+
+
+
+
+  
+  &lt;a href=&#34;https://en.wiktionary.org/wiki/galgame&#34;&gt;Galgame&lt;/a&gt;
+
+. Honestly, I&amp;rsquo;m a master in galgame—I&amp;rsquo;ve played tens of them and happily sink hours into it, crying over routes and debating best girl. Btw, my favorite heroine is 
+
+
+
+
+
+
+
+  
+  &lt;a href=&#34;https://zh.moegirl.org.cn/zh/%E6%A8%B1%E5%B0%8F%E8%B7%AF%E9%9C%B2%E5%A8%9C&#34;&gt;Sakurakouji Luna&lt;/a&gt;
+
+.&lt;/p&gt;
+&lt;p&gt;And as an 
+
+
+
+
+
+
+
+  
+  &lt;a href=&#34;https://en.wiktionary.org/wiki/otaku&#34;&gt;otaku&lt;/a&gt;
+
+, I&amp;rsquo;m also deep into anime. My favorites genre is youth/school romance. Though, ironically, I still don&amp;rsquo;t have a girlfriend QAQ &lt;del&gt;(I&amp;rsquo;ll definitely update this line)&lt;/del&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gallary</title>
+      <link>https://congyuxiaoyoudao.github.io/gallary/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://congyuxiaoyoudao.github.io/gallary/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Nebula</title>
       <link>https://congyuxiaoyoudao.github.io/nebula/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://congyuxiaoyoudao.github.io/nebula/</guid>
       <description></description>
+    </item>
+    <item>
+      <title>Profolio</title>
+      <link>https://congyuxiaoyoudao.github.io/profolio/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://congyuxiaoyoudao.github.io/profolio/</guid>
+      <description>&lt;h2 id=&#34;graphics-projects&#34;&gt;Graphics Projects&lt;/h2&gt;
+&lt;ul class=&#34;favorite-list project-grid&#34;&gt;
+  
+    
+    
+      &lt;li class=&#34;favorite-entry project-entry&#34;&gt;
+        &lt;div class=&#34;favorite-surface project-surface&#34;&gt;
+          &lt;div class=&#34;project-preview&#34;&gt;
+            &lt;img class=&#34;project-art&#34; src=&#34;https://congyuxiaoyoudao.github.io/images/projects/webgpu.png&#34; alt=&#34;WebGPU triangle demo with interactive color controls&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+          &lt;/div&gt;
+          &lt;div class=&#34;project-copy&#34;&gt;
+            &lt;h3&gt;&lt;a class=&#34;project-link&#34; href=&#34;https://congyuxiaoyoudao.github.io/posts/interludes/webgpu-from-scratch/&#34;&gt;WebGPU from Scratch&lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p&gt;From setup to a colorful triangle, with vertex buffers, shaders, and interactive controls.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+    
+  
+    
+    
+      &lt;li class=&#34;favorite-entry project-entry&#34;&gt;
+        &lt;div class=&#34;favorite-surface project-surface&#34;&gt;
+          &lt;div class=&#34;project-preview&#34;&gt;
+            &lt;img class=&#34;project-art&#34; src=&#34;https://congyuxiaoyoudao.github.io/images/projects/poisson.png&#34; alt=&#34;Diagram showing the steps from oriented points to a reconstructed surface&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+          &lt;/div&gt;
+          &lt;div class=&#34;project-copy&#34;&gt;
+            &lt;h3&gt;&lt;a class=&#34;project-link&#34; href=&#34;https://congyuxiaoyoudao.github.io/posts/interludes/poisson-reconstruction/&#34;&gt;Poisson Surface Reconstruction&lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p&gt;Exploring the mathematics behind reconstructing surfaces from oriented point clouds.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+    
+  
+    
+    
+      &lt;li class=&#34;favorite-entry project-entry&#34;&gt;
+        &lt;div class=&#34;favorite-surface project-surface&#34;&gt;
+          &lt;div class=&#34;project-preview&#34;&gt;
+            &lt;img class=&#34;project-art&#34; src=&#34;https://congyuxiaoyoudao.github.io/images/projects/manga.png&#34; alt=&#34;Procedural manga speed lines and their Blender shader nodes&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+          &lt;/div&gt;
+          &lt;div class=&#34;project-copy&#34;&gt;
+            &lt;h3&gt;&lt;a class=&#34;project-link&#34; href=&#34;https://congyuxiaoyoudao.github.io/posts/interludes/manga-speed-lines/&#34;&gt;Drawing Manga Speed Lines&lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p&gt;Building procedural speed lines in Blender with radial patterns, noise, and masks.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+    
+  
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Publications</title>
+      <link>https://congyuxiaoyoudao.github.io/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://congyuxiaoyoudao.github.io/publications/</guid>
+      <description>&lt;article class=&#34;paper-card&#34;&gt;
+  &lt;a class=&#34;paper-teaser&#34; href=&#34;https://congyuxiaoyoudao.github.io/images/publications/chartmind.png&#34;&gt;
+    &lt;img src=&#34;https://congyuxiaoyoudao.github.io/images/publications/chartmind.png&#34; alt=&#34;Overview of the ChartMind benchmark and reasoning analysis&#34; loading=&#34;lazy&#34;&gt;
+  &lt;/a&gt;
+  &lt;div class=&#34;paper-details&#34;&gt;
+    &lt;h2&gt;&lt;a href=&#34;https://tongli97.github.io/ChartMind/&#34;&gt;ChartMind: Benchmark and Deconstruction for Multimodal Chart Reasoning&lt;/a&gt;&lt;/h2&gt;
+    &lt;p&gt;Tong Li, Guodao Sun, &lt;strong&gt;Shunkai Wang&lt;/strong&gt;, Zuoyu Tang, Yang Shu, Xueqian Zheng, Zhentao Zheng, Qi Jiang, Haixia Wang, Ronghua Liang&lt;/p&gt;
+    &lt;p&gt;&lt;em&gt;IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) · Submitted 2025 · Under review&lt;/em&gt;&lt;/p&gt;
+    &lt;p class=&#34;paper-links&#34;&gt;&lt;a href=&#34;https://tongli97.github.io/ChartMind/&#34;&gt;Project&lt;/a&gt;&lt;a href=&#34;https://huggingface.co/datasets/guodaosun/Mega60k&#34;&gt;Dataset&lt;/a&gt;&lt;/p&gt;
+    &lt;p class=&#34;paper-summary&#34;&gt;ChartMind uses Mega60K to examine how multimodal models read and reason about 21 types of charts.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</description>
     </item>
   </channel>
 </rss>
