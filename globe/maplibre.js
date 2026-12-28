@@ -69,7 +69,13 @@
                 marker.setAttribute("aria-expanded", "false");
                 const label = document.createElement("span");
                 label.className = "footprint-label";
-                label.textContent = place.caption;
+                label.textContent = place.label;
+                if (place.date) {
+                    const date = document.createElement("time");
+                    date.dateTime = place.date;
+                    date.textContent = place.date.replaceAll("-", ".");
+                    label.append(date);
+                }
                 marker.append(label);
                 marker.addEventListener("click", () => map.easeTo({center}));
                 new maplibregl.Marker({element: marker, anchor: "center"}).setLngLat(center).addTo(map);
